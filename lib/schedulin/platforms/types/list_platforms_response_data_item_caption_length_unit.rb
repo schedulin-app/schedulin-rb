@@ -9,6 +9,7 @@ module Schedulin
         CHARACTERS = "characters"
         GRAPHEMES = "graphemes"
         CHARACTERS_EMOJI_BYTES = "characters_emoji_bytes"
+        BYTES = "bytes"
       end
     end
   end
