@@ -50,6 +50,8 @@ module Schedulin
       field :tags, -> { Internal::Types::Array[Schedulin::Types::Tag] }, optional: false, nullable: false
 
       field :parts, -> { Internal::Types::Array[Schedulin::Types::PostThreadPart] }, optional: false, nullable: false
+
+      field :warnings, -> { Internal::Types::Array[String] }, optional: false, nullable: false
     end
   end
 end

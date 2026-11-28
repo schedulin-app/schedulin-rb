@@ -28,6 +28,12 @@ module Schedulin
       field :created_at, -> { String }, optional: false, nullable: false, api_name: "createdAt"
 
       field :updated_at, -> { String }, optional: false, nullable: false, api_name: "updatedAt"
+
+      field :caption, -> { String }, optional: true, nullable: false
+
+      field :thumbnail, -> { Schedulin::Types::PostMediaThumbnail }, optional: true, nullable: false
+
+      field :thumbnail_timestamp_ms, -> { Integer }, optional: true, nullable: false, api_name: "thumbnailTimestampMs"
     end
   end
 end
