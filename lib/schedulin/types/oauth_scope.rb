@@ -15,6 +15,8 @@ module Schedulin
       MEDIA_READ = "media:read"
       MEDIA_WRITE = "media:write"
       ANALYTICS_READ = "analytics:read"
+      COMMENTS_READ = "comments:read"
+      COMMENTS_WRITE = "comments:write"
       ORG_READ = "org:read"
       AI_READ = "ai:read"
       AI_WRITE = "ai:write"

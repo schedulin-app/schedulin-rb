@@ -82,5 +82,10 @@ module Schedulin
     def analytics
       @analytics ||= Schedulin::Analytics::Client.new(client: @raw_client)
     end
+
+    # @return [Schedulin::Comments::Client]
+    def comments
+      @comments ||= Schedulin::Comments::Client.new(client: @raw_client)
+    end
   end
 end
