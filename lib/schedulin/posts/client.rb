@@ -329,7 +329,9 @@ module Schedulin
         end
       end
 
-      # Retrieve time series analytics metrics for a post
+      # Retrieve time series analytics metrics for a post, oldest first. A point is stored when a fetch finds the
+      # metrics changed, so each point's totals hold until the next one; the post's `analyticsLastFetchedAt` is when
+      # they were last confirmed.
       #
       # @param request_options [Hash]
       # @param params [Hash]
